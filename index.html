@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopZ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo"> ShopZ</div>
+    
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Services</a>
+      <a href="#">Products</a>
+      <a href="#">Contact</a>
+      <span class="cart">Cart: <span id="cart-count">0</span></span>
+      <section class="search-bar">
+  <input type="text" id="search-input" placeholder="Search products..." />
+  <button onclick="searchProducts()">Search</button>
+  </section>
+    </nav>
+    
+  </header>
+  
+  <section class="hero">
+    <h1>Welcome to ShopZ</h1>
+    <p>Your one-stop destination for Fashion</p>
+  </section>
+
+  <section class="products">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1738951878885-407c329b80eb?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="New Balance">
+      <h3>New Balance Shoes</h3>
+      <p>Available at your favourite colours</p>
+      <span>RS 13,499</span><br><br><br><br><br><br><br><br><br>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="https://freakins.com/cdn/shop/files/8JULY24_17658-Edit_13c655a6-9b2b-4201-9140-53547068d724.jpg?v=1749906600&width=500" alt="Denim">
+      <h3>Cargos</h3>
+      <p>Styles meets Passion</p>
+      <span>RS 2,999</span><br>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="https://imgs.search.brave.com/u1c2-moMLs78NG4YDEJ2mmesQYZ-IkGjsV5w7caCPoI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NzF2QTVld21sY0wu/anBn" alt="Shirt">
+      <h3>GenZ T-Shirt</h3>
+      <p>Good Vibes Only</p>
+      <span>Rs 999</span><br><br><br><br><br>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="https://imgs.search.brave.com/OQwBytasv9FSREms14TPoUI4bhZ4eMPkERrXA9zYjxk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9maXZl/cnItcmVzLmNsb3Vk/aW5hcnkuY29tL3Rf/Z2lnX2NhcmRzX3dl/YixxX2F1dG8sZl9h/dXRvL2dpZ3MvNDAy/MzI0NDE1L29yaWdp/bmFsLzYwZTU3YzA5/NzA5MDVlM2IyMWQ2/Y2NkNzEzOGYwYzEy/YjA5MGE4ZTQucG5n" alt="backpack">
+      <h3>Backpack</h3>
+      <p>Durability and Huge Storage Spaces</p>
+      <span>Rs 4,299</span><br><br><br><br><br><br><br><br><br><br>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+  </section>
+  <footer>
+  <p>&copy; 2025 ShopZ. All rights reserved.</p>
+</footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
